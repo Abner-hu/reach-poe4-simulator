@@ -1,0 +1,19 @@
+[Unit]
+Description=Reach RT-PoE4N PoE tester serial console simulator
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=-/etc/default/reach-poe4-simulator
+ExecStart=/usr/bin/reach-poe4-simulator --state-file /var/lib/reach-poe4-simulator/state.json $OPTS
+Restart=on-failure
+DynamicUser=yes
+RuntimeDirectory=reach-poe4-simulator
+StateDirectory=reach-poe4-simulator
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

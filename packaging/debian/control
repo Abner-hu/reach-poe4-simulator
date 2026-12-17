@@ -1,0 +1,14 @@
+Package: reach-poe4-simulator
+Version: @VERSION@
+Section: electronics
+Priority: optional
+Architecture: all
+Installed-Size: @SIZE@
+Depends: python3 (>= 3.8)
+Maintainer: reach-poe4-simulator maintainers <noreply@example.com>
+Description: Simulator of the Reach RT-PoE4N PoE tester serial console
+ Emulates the command line of the Reach Technology RT-PoE4N 24-port Power over
+ Ethernet tester (prompt "RT-PoE4>", commands terminated by CR, pN/gM port and
+ group prefixes) so that production-test scripts can be developed and tested
+ without hardware.  The serial port is exposed as a TCP socket and/or a
+ pseudo terminal.

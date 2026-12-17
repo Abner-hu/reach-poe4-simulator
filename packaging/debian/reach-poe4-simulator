@@ -1,0 +1,6 @@
+#!/usr/bin/python3
+import sys
+
+from poe4sim.cli import main
+
+sys.exit(main())

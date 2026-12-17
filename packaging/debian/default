@@ -1,0 +1,5 @@
+# Options for the reach-poe4-simulator systemd service.
+# Run `reach-poe4-simulator --help` for the full list.
+#
+# TCP serial port on 127.0.0.1:7001 and a pty at /run/reach-poe4-simulator/ttyPOE4.
+OPTS="--bind 127.0.0.1 --port 7001 --pty /run/reach-poe4-simulator/ttyPOE4 --pty-mode 666"

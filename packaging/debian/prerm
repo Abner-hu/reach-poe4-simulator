@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+if [ "$1" = remove ] || [ "$1" = upgrade ] || [ "$1" = deconfigure ]; then
+    if [ -d /run/systemd/system ]; then
+        systemctl stop reach-poe4-simulator.service || true
+    fi
+fi
+if command -v py3clean >/dev/null 2>&1; then
+    py3clean -p reach-poe4-simulator
+fi
+exit 0

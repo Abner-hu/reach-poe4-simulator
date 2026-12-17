@@ -1,0 +1,14 @@
+{
+  "ambient_c": 25.0,
+  "pse_defaults": {
+    "voltage": 50.5,
+    "alt_capable": false
+  },
+  "ports": {
+    "3": {"cal_fail": true},
+    "5": {"present": false},
+    "7": {"voltage": 53.0, "negative_polarity": true},
+    "9": {"alt_capable": true, "alt_voltage": 52.0},
+    "12": {"over_temp": true}
+  }
+}
